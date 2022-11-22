@@ -22,7 +22,7 @@ You just created the pod file and opened it using Xcode! Ready to add some conte
 Copy and paste the following lines into the Xcode window:  
     
     def share_pods
-      pod 'QWeather', '~> 4.9.1'
+      pod 'QWeather-SDK', '~> 4.9.1'
     end 
 
     target 'YourTargetName-iOS' do
